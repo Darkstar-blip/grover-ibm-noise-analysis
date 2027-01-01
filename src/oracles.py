@@ -1,4 +1,5 @@
 from qiskit import QuantumCircuit
+from qiskit.circuit.library import DiagonalGate
 
 
 def sat_oracle(num_vars: int = 3) -> QuantumCircuit:
@@ -63,7 +64,7 @@ def threshold_rule_oracle(
             diag[state] = -1.0
 
     qc = QuantumCircuit(num_flags, name="Rule_Oracle")
-    qc.diagonal(diag.tolist(), list(range(num_flags)))
+    qc.append(DiagonalGate(diag.tolist()), list(range(num_flags)))
     return qc
 
 
