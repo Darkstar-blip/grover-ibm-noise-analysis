@@ -1,0 +1,22 @@
+{
+  "sat": {
+    "valid_solutions": [
+      "010",
+      "011",
+      "101"
+    ],
+    "ideal_success": 0.5947,
+    "noisy_success": 0.5166,
+    "tvd": 0.1499
+  },
+  "rule_match": {
+    "valid_solutions": [
+      "011",
+      "101",
+      "111"
+    ],
+    "ideal_success": 0.8291,
+    "noisy_success": 0.7983,
+    "tvd": 0.0308
+  }
+}
